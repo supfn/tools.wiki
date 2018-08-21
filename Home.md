@@ -2,6 +2,7 @@
 
 追本溯源，知其然 知其所然 ！
 
+## 优秀软件工程师的二十大品质
 
 * Logical thinking（逻辑思维）
 * Pattern recognition（模式识别）
