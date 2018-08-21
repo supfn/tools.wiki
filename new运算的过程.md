@@ -1,5 +1,7 @@
 js 是基于原型编程的一门语言，要得到一个对象，不是通过实例化类，而是找到一个对象作为原型并克隆它。
 
+下面来模拟new运算的过程：
+
 ```javascript
 function P(name){
     this.name = name
