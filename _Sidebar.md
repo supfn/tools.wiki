@@ -6,6 +6,8 @@
 ## Javascript
 - [DOM事件模型](https://github.com/supfn/tools/wiki/DOM%E4%BA%8B%E4%BB%B6%E6%A8%A1%E5%9E%8B)
 - [new运算的过程](https://github.com/supfn/tools/wiki/new%E8%BF%90%E7%AE%97%E7%9A%84%E8%BF%87%E7%A8%8B)
+- [位运算](https://github.com/supfn/tools/wiki/%E4%BD%8D%E8%BF%90%E7%AE%97)
+
 
 
 ## CSS
