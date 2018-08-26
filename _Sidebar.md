@@ -12,7 +12,7 @@
 
 ## Node
 - [module模块加载机制](https://github.com/supfn/tools/wiki/module%E6%A8%A1%E5%9D%97%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
-- [如何使用NPM来管理Node](https://github.com/supfn/tools/wiki/module%E6%A8%A1%E5%9D%97%E5%8A%A0%E8%BD%BD%E6%9C%BA%E5%88%B6)
+- [如何使用NPM来管理Node](https://github.com/supfn/tools/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8NPM%E6%9D%A5%E7%AE%A1%E7%90%86Node)
 
 ## CSS
 - [CSS技巧总结](https://github.com/supfn/tools/wiki/CSS%E6%8A%80%E5%B7%A7%E6%80%BB%E7%BB%93)
