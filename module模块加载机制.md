@@ -10,7 +10,7 @@
 
 ### 模块加载流程图
 
-![image](https://raw.githubusercontent.com/supfn/tools/master/tmp_img/load_module.png)
+![image](https://github.com/supfn/tools/blob/master/wiki_images/node/module/load-module.png)
 
 ##### 注意
 
@@ -166,7 +166,7 @@ var filename = Module._findPath(request, paths, isMain);
 
 #### 整个查找流程：
 
-  ![image](https://raw.githubusercontent.com/supfn/tools/master/tmp_img/_findPath.jpg)
+  ![image](https://github.com/supfn/tools/blob/master/wiki_images/node/module/find-path.jpg)
 
 ### NPM 包结构
 
