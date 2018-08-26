@@ -243,7 +243,7 @@ npm install <package.json folder>
 
 只需将路径指向`package.json`存在的目录即可。然后在代码中`require('package')`即可使用。
 
-更多NPM使用技巧可以参见 [这里](http://www.infoq.com/cn/articles/msh-using-npm-manage-node.js-dependence) 
+更多NPM使用技巧可以参见 [这里](https://github.com/supfn/tools/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8NPM%E6%9D%A5%E7%AE%A1%E7%90%86Node) 
 
 
 ### Node.js模块与Browser端模块的异同
