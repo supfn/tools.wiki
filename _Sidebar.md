@@ -4,6 +4,7 @@
 
 ## web 性能
 - [页面性能指标](https://github.com/supfn/tools/wiki/%E9%A1%B5%E9%9D%A2%E6%80%A7%E8%83%BD%E6%8C%87%E6%A0%87)
+- [HTML5-prefetch](https://github.com/supfn/tools/wiki/HTML5-prefetch)
 
 ## Javascript
 - [DOM事件模型](https://github.com/supfn/tools/wiki/DOM%E4%BA%8B%E4%BB%B6%E6%A8%A1%E5%9E%8B)
